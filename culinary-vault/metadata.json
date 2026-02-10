@@ -1,0 +1,7 @@
+{
+  "name": "Culinary Vault",
+  "description": "A high-end recipe management application featuring AI-powered recipe generation, smart scaling cook mode, and advanced tagging.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
